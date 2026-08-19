@@ -1,5 +1,36 @@
 const container = document.querySelector('.soft-aurora-container');
 
+const setupAboutAnimations = () => {
+  const aboutSection = document.querySelector('#about');
+  if (!aboutSection) return;
+
+  const aboutAnimatedElements = aboutSection.querySelectorAll('[data-animate]');
+  if (!aboutAnimatedElements.length) return;
+
+  const aboutObserver = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        const element = entry.target;
+        const animationClasses = element.dataset.animate;
+        if (animationClasses) {
+          element.classList.add(...animationClasses.split(' '));
+        }
+
+        aboutObserver.unobserve(element);
+      });
+    },
+    {
+      threshold: 0.25,
+    },
+  );
+
+  aboutAnimatedElements.forEach(element => aboutObserver.observe(element));
+};
+
+setupAboutAnimations();
+
 if (container) {
   const vertexSource = `#version 300 es
     in vec2 position;
