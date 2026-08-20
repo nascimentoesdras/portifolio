@@ -27,10 +27,10 @@
 
   <body class="w-full text-gray-200 bg-neutral-950">
   <!-- Nav -->
-    <nav class="w-full h-10 flex justify-between items-center fixed z-50">
+    <nav id="nav" class="w-full h-10 flex justify-between items-center fixed z-50">
       <ul class="flex gap-10 m-auto">
         <li class="animate__animated animate__fadeInUp">
-          <a href="index.html">Home</a>
+          <a href="#hero">Home</a>
         </li>
         <li class="animate__animated animate__fadeInUp">
           <a href="#about">About</a>
@@ -45,20 +45,21 @@
     </nav>
   <!-- Hero Section -->
     <section
+      id="hero"
       class="hero w-full h-screen flex flex-col justify-center items-center border-b border-gray-700"
     >
       <div class="soft-aurora-container" aria-hidden="true"></div>
       <main>
         <h1
           id="hero-title"
-          class="animate__animated animate__fadeInLeft animate__faster text-5xl mt-20"
+          class="animate__animated animate__fadeInLeft animate__faster text-5xl mt-40"
         >
           Esdras Nascimento
         </h1>
         <h2 class="animate__animated animate__fadeInLeft animate__fast">
           WEB DEVELOPER
         </h2>
-        <div class="flex justify-between gap-10 mt-10">
+        <div class="flex justify-between gap-10 mt-10 mb-15">
           <p class="animate__animated animate__fadeInLeft animate__fast">
             São Gonçalo do Amarante, RN
           </p>
@@ -72,7 +73,7 @@
         <div
           class="animate__animated animate__fadeInLeft animate__fast flex flex-col justify-center items-center gap-2 mt-15"
         >
-          <p>SCROLL DOWN</p>
+          <p class="mt-15">SCROLL DOWN</p>
           <p
             class="animate__animated animate__fadeInDown animate__infinite text-2xl"
           >

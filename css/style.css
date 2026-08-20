@@ -7,6 +7,12 @@
     --font-family: Venus;
 }
 
+html{
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: oklch(62.3% 0.214 259.815) #111827;
+}
+
 .hero {
     position: relative;
     isolation: isolate;
