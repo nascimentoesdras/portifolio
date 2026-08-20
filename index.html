@@ -11,22 +11,29 @@
       type="text/css"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     />
+
+    <!-- Animate.css -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
     />
 
+    <!-- Tailwind CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
+    <!-- Custom css -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
 
   <body class="w-full text-gray-200 bg-neutral-950">
-    <!-- Nav -->
-    <nav class="w-full h-10 flex justify-between items-center">
+  <!-- Nav -->
+    <nav class="w-full h-10 flex justify-between items-center fixed z-50">
       <ul class="flex gap-10 m-auto">
         <li class="animate__animated animate__fadeInUp">
           <a href="index.html">Home</a>
+        </li>
+        <li class="animate__animated animate__fadeInUp">
+          <a href="#about">About</a>
         </li>
         <li class="animate__animated animate__fadeInUp">
           <a href="#projects">My projects</a>
@@ -36,7 +43,7 @@
         </li>
       </ul>
     </nav>
-    <!-- Hero Section -->
+  <!-- Hero Section -->
     <section
       class="hero w-full h-screen flex flex-col justify-center items-center border-b border-gray-700"
     >
@@ -75,25 +82,25 @@
       </main>
     </section>
 
-    <!-- About-->
+  <!-- About-->
     <section id="about" class="flex w-full h-screen border-b border-gray-700 p-10">
       <div class="w-1/2 h-full p-15">
         <h3
-          data-animate="animate__animated animate__slideInLeft animate__fast"
+          data-animate="animate__animated animate__slideInLeft"
           class="text-4xl/15"
         >
-          Eu sou um desenvolvedor web fullstack<br> apaixonado por criar
-          experiências digitais envolventes e funcionais.
+          Eu sou um <span class="text-blue-500">desenvolvedor web fullstack</span><br> apaixonado por criar
+          experiências digitais envolventes e <span class="text-blue-500">funcionais</span>.
         </h3>
         <p
-          data-animate="animate__animated animate__slideInLeft animate__fast"
-          class="mt-10 text-xl text-gray-400"
+          data-animate="animate__animated animate__slideInRight"
+          class="mt-10 text-base text-gray-400"
         >
           Ajudo pessoas e empresas a transformar suas ideias em realidade, 
           desenvolvendo soluções web personalizadas que atendam às suas necessidades e objetivos.
         </p>
       </div>
-      <div class="icons w-1/2 h-full p-10 text-5xl flex flex-row items-center justify-center gap-10 grid-cols-3">
+      <div class="icons w-1/2 h-full p-10 text-6xl flex items-center justify-center gap-10 grid-cols-3">
         <i
           data-animate="animate__animated animate__slideInUp"
           style="--animate-duration: 0.45s;"
@@ -126,8 +133,17 @@
         ></i>
       </div>
     </section>
-    <section class="flex w-full h-screen border-b border-gray-700 p-10">
 
+<!-- My Lab -->
+    <section id="projects" class="flex items-center justify-center w-full h-screen border-b border-gray-700 p-10">
+      <p>In progress...</p>
+    </section>
+
+<!-- Contact -->
+    <section id="contact" class="flex flex-col items-center justify-center w-full h-screen p-10 leading-16">
+      <img class="w-40 h-40 rounded-full" src="./assets/img/foto.webp" alt="foto do desenvolvedor" />
+      <h3 class="text-4xl/15 mt-10">Tem um projeto em mente? Vamos conversar!</h3>
+      <button id="whatsapp">Entre em contato</button>
     </section>
     <script src="./js/app.js"></script>
   </body>
