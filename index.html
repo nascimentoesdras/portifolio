@@ -1,151 +1,44 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Esdras Nascimento - Web Developer</title>
+<head>
+  <!-- UTF-8 e responsive -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Basic SEO -->
+  <meta name="description" content="Esdras Nascimento - web designer">
+  <meta name="keywords" content="web designer, designer, web, design, developer, front-end, front end, esdras nascimento, esdras, nascimento">
+  <meta name="author" content="Esdras Nascimento">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
 
-    <!-- Dev Icons -->
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-    />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="Esdras Nascimento - web designer">
+  <meta property="og:description" content="Esdras Nascimento - web designer">
+  <meta property="og:image" content="https://example.com/image.jpg">
+  <meta property="og:url" content="https://example.com">
 
-    <!-- Animate.css -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-    />
+  <!-- X (Twitter) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Esdras Nascimento - web designer">
+  <meta name="twitter:description" content="Esdras Nascimento - web designer">
+  <meta name="twitter:image" content="https://example.com/image.jpg">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <!-- Custom css -->
-    <link rel="stylesheet" href="./css/style.css" />
-  </head>
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#000000">
+  <title>Esdras Nascimento - web designer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="w-full h-screen"></section>
+  <section class="w-full h-screen"></section>
+  <section class="w-full h-screen"></section>
+  <footer>
+    <p>&copy; <span id="year"></span> Esdras Nascimento. Todos os direitos reservados.</p>
+  </footer>
 
-  <body class="w-full text-gray-200 bg-neutral-950">
-  <!-- Nav -->
-    <nav id="nav" class="w-full h-10 flex justify-between items-center fixed z-50">
-      <ul class="flex gap-10 m-auto">
-        <li class="animate__animated animate__fadeInUp">
-          <a href="#hero">Home</a>
-        </li>
-        <li class="animate__animated animate__fadeInUp">
-          <a href="#about">About</a>
-        </li>
-        <li class="animate__animated animate__fadeInUp">
-          <a href="#projects">My projects</a>
-        </li>
-        <li class="animate__animated animate__fadeInUp">
-          <a href="#contact">Contact</a>
-        </li>
-      </ul>
-    </nav>
-  <!-- Hero Section -->
-    <section
-      id="hero"
-      class="hero w-full h-screen flex flex-col justify-center items-center border-b border-gray-700"
-    >
-      <div class="soft-aurora-container" aria-hidden="true"></div>
-      <main>
-        <h1
-          id="hero-title"
-          class="animate__animated animate__fadeInLeft animate__faster text-5xl mt-40"
-        >
-          Esdras Nascimento
-        </h1>
-        <h2 class="animate__animated animate__fadeInLeft animate__fast">
-          WEB DEVELOPER
-        </h2>
-        <div class="flex justify-between gap-10 mt-10 mb-15">
-          <p class="animate__animated animate__fadeInLeft animate__fast">
-            São Gonçalo do Amarante, RN
-          </p>
-          <p
-            id="year"
-            class="animate__animated animate__fadeInLeft animate__fast"
-          >
-            year
-          </p>
-        </div>
-        <div
-          class="animate__animated animate__fadeInLeft animate__fast flex flex-col justify-center items-center gap-2 mt-15"
-        >
-          <p class="mt-15">SCROLL DOWN</p>
-          <p
-            class="animate__animated animate__fadeInDown animate__infinite text-2xl"
-          >
-            ↓
-          </p>
-        </div>
-      </main>
-    </section>
-
-  <!-- About-->
-    <section id="about" class="flex w-full h-screen border-b border-gray-700 p-10">
-      <div class="w-1/2 h-full p-15">
-        <h3
-          data-animate="animate__animated animate__slideInLeft"
-          class="text-4xl/15"
-        >
-          Eu sou um <span class="text-blue-500">desenvolvedor web fullstack</span><br> apaixonado por criar
-          experiências digitais envolventes e <span class="text-blue-500">funcionais</span>.
-        </h3>
-        <p
-          data-animate="animate__animated animate__slideInRight"
-          class="mt-10 text-base text-gray-400"
-        >
-          Ajudo pessoas e empresas a transformar suas ideias em realidade, 
-          desenvolvendo soluções web personalizadas que atendam às suas necessidades e objetivos.
-        </p>
-      </div>
-      <div class="icons w-1/2 h-full p-10 text-6xl flex items-center justify-center gap-10 grid-cols-3">
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s;"
-          class="devicon-html5-plain"
-        ></i>
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s; animation-delay: 0.08s;"
-          class="devicon-css3-plain"
-        ></i>
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s; animation-delay: 0.16s;"
-          class="devicon-javascript-plain"
-        ></i>
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s; animation-delay: 0.24s;"
-          class="devicon-python-plain"
-        ></i>
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s; animation-delay: 0.32s;"
-          class="devicon-flask-original"
-        ></i>
-        <i
-          data-animate="animate__animated animate__slideInUp"
-          style="--animate-duration: 0.45s; animation-delay: 0.4s;"
-          class="devicon-github-original"
-        ></i>
-      </div>
-    </section>
-
-<!-- My Lab -->
-    <section id="projects" class="flex items-center justify-center w-full h-screen border-b border-gray-700 p-10">
-      <p>In progress...</p>
-    </section>
-
-<!-- Contact -->
-    <section id="contact" class="flex flex-col items-center justify-center w-full h-screen p-10 leading-16">
-      <img class="w-40 h-40 rounded-full" src="./assets/img/foto.webp" alt="foto do desenvolvedor" />
-      <h3 class="text-4xl/15 mt-10">Tem um projeto em mente? Vamos conversar!</h3>
-      <button id="whatsapp">Entre em contato</button>
-    </section>
-    <script src="./js/app.js"></script>
-  </body>
+  <script src="./js/app.js"></script>
+</body>
 </html>
