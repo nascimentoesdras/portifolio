@@ -3,3 +3,39 @@
 @import url('./utils.css');
 @import url('./responsive.css');
 
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--bg-color);
+    color: var(--secondary-color);
+    padding: var(--body-padding);
+}
+
+header{
+    height: 60px;
+    margin: auto;
+    z-index: 5;
+    font-family: var(--font-family-1);
+}
+
+header a{
+    margin-right: var(--nav-links-margin);
+}
+
+.hero-content{
+    z-index: 4;
+}
+.h1-hero{
+    font-family: var(--font-family-1);
+    font-weight: var(--font-weight-1);
+    font-style: var(--font-style-1);
+    font-size: var(--font-size-h1-hero);
+}
+.h2-Hero{
+    font-family: var(--font-family-2);
+    font-weight: var(--font-weight-2);
+    font-style: var(--font-style-2);
+    font-size: var(--font-size-h2-hero);
+}

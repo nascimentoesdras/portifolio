@@ -31,14 +31,29 @@
   <title>Esdras Nascimento - web designer</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <section class="w-full h-screen"></section>
+<body class="w-full">
+  <header class="w-full flex flex-center position-fixed">
+      <a href="index.html">Home</a>
+      <a href="#projetos">projetos</a>
+      <a href="#sobre">sobre</a>
+      <a href="#contato">contato</a>
+  </header>
+  <section class="w-full h-screen flex flex-column flex-center">
+    <div id="particles-js" class="w-full h-screen position-absolute"></div>
+    <div class="hero-content flex flex-center flex-column  h-full">
+      <h3>hi, i'm</h3>
+      <h1 class="h1-hero">Esdras Nascimento</h1>
+      <h3 class="h3-hero">web developer</h3>
+    </div>
+  </section>
   <section class="w-full h-screen"></section>
   <section class="w-full h-screen"></section>
   <footer>
     <p>&copy; <span id="year"></span> Esdras Nascimento. Todos os direitos reservados.</p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="./js/particles.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>

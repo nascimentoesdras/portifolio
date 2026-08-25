@@ -1,4 +1,4 @@
-.w-100{
+.w-full{
     width: 100%;
 }
 .h-screen{
@@ -43,4 +43,13 @@
 }
 .justify-evenly{
     justify-content: space-evenly;
+}
+.object-cover{
+    object-fit: cover;
+}
+.position-absolute{
+    position: absolute;
+}
+.position-fixed{
+    position: fixed;
 }
