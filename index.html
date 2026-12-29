@@ -1,59 +1,515 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-  <!-- UTF-8 e responsive -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Basic SEO -->
-  <meta name="description" content="Esdras Nascimento - web designer">
-  <meta name="keywords" content="web designer, designer, web, design, developer, front-end, front end, esdras nascimento, esdras, nascimento">
-  <meta name="author" content="Esdras Nascimento">
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Esdras Nascimento, desenvolvedor web. Soluções digitais para negócios."
+    >
+    <title>Esdras Nascimento — Desenvolvedor Web</title>
 
-  <!-- Open Graph / Facebook -->
-  <meta property="og:title" content="Esdras Nascimento - web designer">
-  <meta property="og:description" content="Esdras Nascimento - web designer">
-  <meta property="og:image" content="https://example.com/image.jpg">
-  <meta property="og:url" content="https://example.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk"
+      crossorigin="anonymous"
+    >
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 
-  <!-- X (Twitter) -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Esdras Nascimento - web designer">
-  <meta name="twitter:description" content="Esdras Nascimento - web designer">
-  <meta name="twitter:image" content="https://example.com/image.jpg">
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"
+      integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"
+      integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script type="module" src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header id="top" class="hero-header" data-hero-header>
+      <a class="hero-header__brand" href="#inicio">ESDRAS NASCIMENTO</a>
+      <nav class="hero-header__nav" aria-label="Navegação das seções">
+        <a href="#sobre">SOBRE</a>
+        <a href="#servicos">SERVIÇOS</a>
+        <a href="#tecnologias">TECNOLOGIAS</a>
+        <a href="#projetos">PROJETOS</a>
+        <a href="#processo">PROCESSO</a>
+        <a href="#contato">CONTATO</a>
+      </nav>
+      <div class="hero-header__details">
+        <span class="hero-header__role">DESENVOLVEDOR WEB</span>
+        <span class="hero-header__language" lang="pt-BR">PT-BR</span>
+      </div>
+    </header>
 
+    <main id="app">
+      <section
+        id="inicio"
+        class="hero"
+        aria-labelledby="hero-title"
+        data-hero
+      >
+        <div class="row g-0 hero__row">
+          <div class="col-md-7 hero__copy">
+            <p class="editorial-label hero__identifier" data-hero-copy>
+              PERFIL / 2026
+            </p>
 
-  <!-- Theme Color -->
-  <meta name="theme-color" content="#000000">
-  <title>Esdras Nascimento - web designer</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body class="w-full">
-  <header class="w-full flex flex-center position-fixed">
-      <a href="index.html">Home</a>
-      <a href="#projetos">projetos</a>
-      <a href="#sobre">sobre</a>
-      <a href="#contato">contato</a>
-  </header>
-  <section class="w-full h-screen flex flex-column flex-center">
-    <div id="particles-js" class="w-full h-screen position-absolute"></div>
-    <div class="hero-content flex flex-center flex-column  h-full">
-      <h3>hi, i'm</h3>
-      <h1 class="h1-hero">Esdras Nascimento</h1>
-      <h3 class="h3-hero">web developer</h3>
-    </div>
-  </section>
-  <section class="w-full h-screen"></section>
-  <section class="w-full h-screen"></section>
-  <footer>
-    <p>&copy; <span id="year"></span> Esdras Nascimento. Todos os direitos reservados.</p>
-  </footer>
+            <h1 id="hero-title" class="hero__title" aria-label="Esdras Nascimento">
+              <span class="hero__title-mask" aria-hidden="true">
+                <span data-hero-title-line>ESDRAS</span>
+              </span>
+              <span class="hero__title-mask" aria-hidden="true">
+                <span data-hero-title-line>NASCIMENTO</span>
+              </span>
+            </h1>
 
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  <script src="./js/particles.js"></script>
-  <script src="./js/app.js"></script>
-</body>
+            <p class="hero__description" data-hero-copy>
+              Desenvolvo soluções digitais para negócios que desejam fortalecer
+              sua presença online, automatizar processos e transformar ideias
+              em produtos funcionais.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                class="hero__action hero__action--primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-whatsapp-link
+                data-whatsapp-message="general"
+                data-hero-action
+              >
+                <span>Vamos conversar</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                class="hero__action hero__action--secondary"
+                href="#projetos"
+                data-hero-action
+              >
+                <span>Conhecer projetos</span>
+                <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-md-5 hero__portrait-column">
+            <figure class="editorial-portrait hero__portrait" data-hero-portrait>
+              <img
+                src="assets/images/photo.png"
+                alt="Retrato de Esdras Nascimento"
+                width="1440"
+                height="1440"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <figcaption class="hero__portrait-caption">
+                <span>ESDRAS NASCIMENTO</span>
+                <span>01 / PERFIL</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="sobre"
+        class="editorial-section about-section"
+        aria-labelledby="about-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="about-title" class="section-heading">
+                <span class="section-heading__number">01</span>
+                <span class="section-heading__label">/ SOBRE</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <div class="row gy-4 gx-lg-5 about-copy" data-scroll-stagger>
+                <p class="col-12 col-md-6" data-scroll-item>
+                  Sou estudante de Sistemas para Internet no IFRN e atuo no
+                  desenvolvimento de soluções digitais.
+                </p>
+                <p class="col-12 col-md-6" data-scroll-item>
+                  Meu trabalho busca transformar necessidades de negócios em
+                  sites, sistemas e processos digitais mais claros.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="servicos"
+        class="editorial-section services-section"
+        aria-labelledby="services-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="services-title" class="section-heading">
+                <span class="section-heading__number">02</span>
+                <span class="section-heading__label">/ SERVIÇOS</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <p class="section-intro">
+                Sites, sistemas e automações para necessidades reais de negócios.
+              </p>
+              <div class="service-list" data-scroll-stagger>
+                <hr class="editorial-rule" data-scroll-rule>
+                <details class="service-item" data-scroll-item>
+                  <summary class="service-item__summary">
+                    <span class="service-item__number">01</span>
+                    <h3 class="service-item__name">Desenvolvimento de sites</h3>
+                    <i class="bi bi-plus service-item__indicator" aria-hidden="true"></i>
+                  </summary>
+                  <div class="service-item__details">
+                    <p>
+                      Sites profissionais, responsivos e alinhados à identidade
+                      do negócio.
+                    </p>
+                    <p class="service-item__benefit">
+                      <span>Benefício / </span>
+                      Apresente seu negócio com clareza em qualquer tela.
+                    </p>
+                    <a
+                      class="text-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-whatsapp-link
+                      data-whatsapp-message="site"
+                    >
+                      Quero um site
+                      <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </details>
+
+                <hr class="editorial-rule" data-scroll-rule>
+                <details class="service-item" data-scroll-item>
+                  <summary class="service-item__summary">
+                    <span class="service-item__number">02</span>
+                    <h3 class="service-item__name">Landing pages</h3>
+                    <i class="bi bi-plus service-item__indicator" aria-hidden="true"></i>
+                  </summary>
+                  <div class="service-item__details">
+                    <p>
+                      Páginas objetivas para divulgar um produto, serviço ou
+                      campanha.
+                    </p>
+                    <p class="service-item__benefit">
+                      <span>Benefício / </span>
+                      Dê destaque à mensagem e à próxima ação.
+                    </p>
+                    <a
+                      class="text-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-whatsapp-link
+                      data-whatsapp-message="landingPage"
+                    >
+                      Preciso de uma landing page
+                      <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </details>
+
+                <hr class="editorial-rule" data-scroll-rule>
+                <details class="service-item" data-scroll-item>
+                  <summary class="service-item__summary">
+                    <span class="service-item__number">03</span>
+                    <h3 class="service-item__name">Sistemas e aplicações web</h3>
+                    <i class="bi bi-plus service-item__indicator" aria-hidden="true"></i>
+                  </summary>
+                  <div class="service-item__details">
+                    <p>
+                      Aplicações web planejadas para rotinas e necessidades
+                      específicas.
+                    </p>
+                    <p class="service-item__benefit">
+                      <span>Benefício / </span>
+                      Organize processos em fluxos digitais claros.
+                    </p>
+                    <a
+                      class="text-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-whatsapp-link
+                      data-whatsapp-message="application"
+                    >
+                      Tenho uma ideia de sistema
+                      <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </details>
+
+                <hr class="editorial-rule" data-scroll-rule>
+                <details class="service-item" data-scroll-item>
+                  <summary class="service-item__summary">
+                    <span class="service-item__number">04</span>
+                    <h3 class="service-item__name">Automações e integrações</h3>
+                    <i class="bi bi-plus service-item__indicator" aria-hidden="true"></i>
+                  </summary>
+                  <div class="service-item__details">
+                    <p>
+                      Integrações entre ferramentas e rotinas para reduzir
+                      tarefas manuais.
+                    </p>
+                    <p class="service-item__benefit">
+                      <span>Benefício / </span>
+                      Libere tempo de tarefas repetitivas.
+                    </p>
+                    <a
+                      class="text-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-whatsapp-link
+                      data-whatsapp-message="automation"
+                    >
+                      Quero automatizar processos
+                      <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </details>
+                <hr class="editorial-rule" data-scroll-rule>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="tecnologias"
+        class="editorial-section technology-section"
+        aria-labelledby="technology-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="technology-title" class="section-heading">
+                <span class="section-heading__number">03</span>
+                <span class="section-heading__label">/ TECNOLOGIAS</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <p class="section-intro">
+                Ferramentas, conhecimentos e infraestrutura.
+              </p>
+              <div class="technology-list" data-scroll-stagger>
+                <div class="technology-row" data-scroll-item>
+                  <h3 class="technology-row__category">Desenvolvimento web</h3>
+                  <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                    <li>Python</li>
+                  </ul>
+                </div>
+                <hr class="editorial-rule" data-scroll-rule>
+                <div class="technology-row" data-scroll-item>
+                  <h3 class="technology-row__category">Ferramentas de desenvolvimento</h3>
+                  <ul>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                  </ul>
+                </div>
+                <hr class="editorial-rule" data-scroll-rule>
+                <div class="technology-row" data-scroll-item>
+                  <h3 class="technology-row__category">Monitoramento e observabilidade</h3>
+                  <ul>
+                    <li>Zabbix</li>
+                    <li>Grafana</li>
+                  </ul>
+                </div>
+                <hr class="editorial-rule" data-scroll-rule>
+                <div class="technology-row" data-scroll-item>
+                  <h3 class="technology-row__category">Infraestrutura e suporte</h3>
+                  <ul>
+                    <li>Suporte técnico</li>
+                    <li>Infraestrutura de redes</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="projetos"
+        class="editorial-section projects-section"
+        aria-labelledby="projects-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="projects-title" class="section-heading">
+                <span class="section-heading__number">04</span>
+                <span class="section-heading__label">/ PROJETOS</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <article class="project-entry">
+                <div class="project-entry__details" data-scroll-stagger>
+                  <p class="editorial-label" data-scroll-item>
+                    APLICAÇÃO WEB / PROJETO AUTORAL
+                  </p>
+                  <h3 data-scroll-item>Pokédex</h3>
+                  <p data-scroll-item>
+                    Explore Pokémon, atributos e evoluções em português,
+                    com dados consultados na PokeAPI.
+                  </p>
+                  <a
+                    class="text-link"
+                    href="https://nascimentoesdras.github.io/pokedex/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-scroll-item
+                  >
+                    Abrir projeto
+                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+              <hr class="editorial-rule project-rule" data-scroll-rule>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="processo"
+        class="editorial-section process-section"
+        aria-labelledby="process-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="process-title" class="section-heading">
+                <span class="section-heading__number">05</span>
+                <span class="section-heading__label">/ PROCESSO</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ol class="row list-unstyled process-list" data-scroll-stagger>
+                <li class="col-12 col-sm-6 col-lg-3 process-step" data-scroll-item>
+                  <span class="process-step__number">01</span>
+                  <h3>Entendimento</h3>
+                  <p>Alinhar objetivos, contexto e necessidades.</p>
+                </li>
+                <li class="col-12 col-sm-6 col-lg-3 process-step" data-scroll-item>
+                  <span class="process-step__number">02</span>
+                  <h3>Planejamento</h3>
+                  <p>Definir estrutura, funcionalidades e tecnologias.</p>
+                </li>
+                <li class="col-12 col-sm-6 col-lg-3 process-step" data-scroll-item>
+                  <span class="process-step__number">03</span>
+                  <h3>Desenvolvimento</h3>
+                  <p>Construir a interface e implementar a solução.</p>
+                </li>
+                <li class="col-12 col-sm-6 col-lg-3 process-step" data-scroll-item>
+                  <span class="process-step__number">04</span>
+                  <h3>Entrega</h3>
+                  <p>Validar, ajustar e preparar a entrega.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contato"
+        class="editorial-section contact-section"
+        aria-labelledby="contact-title"
+      >
+        <div class="container-fluid editorial-container">
+          <div class="row gy-4 gx-lg-5">
+            <div class="col-12 col-lg-4">
+              <h2 id="contact-title" class="section-heading section-heading--inverse">
+                <span class="section-heading__number">06</span>
+                <span class="section-heading__label">/ CONTATO</span>
+              </h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <div class="contact-content" data-scroll-stagger>
+                <h3 class="contact-title" data-scroll-item>
+                  Tem um projeto em mente?
+                </h3>
+                <p class="contact-section__intro" data-scroll-item>
+                  Conte o que seu negócio precisa. Vamos conversar sobre uma
+                  solução digital.
+                </p>
+                <div class="contact-links" data-scroll-item>
+                  <a
+                    class="contact-link contact-link--primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-whatsapp-link
+                    data-whatsapp-message="general"
+                  >
+                    <span>Vamos conversar</span>
+                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                  <a class="contact-link" data-email-link></a>
+                  <a
+                    class="contact-link"
+                    data-github-link
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container-fluid editorial-container">
+        <div class="site-footer__inner">
+          <a class="site-footer__brand" href="#top">ESDRAS NASCIMENTO</a>
+          <span class="site-footer__role">DESENVOLVEDOR WEB</span>
+          <span class="site-footer__copyright">
+            © <span data-current-year></span> ESDRAS NASCIMENTO
+          </span>
+          <a data-github-link target="_blank" rel="noopener noreferrer">GITHUB</a>
+          <a href="#contato">CONTATO</a>
+          <a class="site-footer__top" href="#top">
+            VOLTAR AO TOPO
+            <i class="bi bi-arrow-up" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

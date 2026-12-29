@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+
+  --color-black: #080808;
+  --color-black-soft: #151515;
+  --color-white: #ffffff;
+  --color-paper: #f8f8f6;
+  --color-gray: #858585;
+  --color-gray-light: #dadada;
+
+  --color-background: var(--color-white);
+  --color-surface: var(--color-paper);
+  --color-text: var(--color-black);
+  --color-text-muted: #666666;
+  --color-border: var(--color-gray-light);
+
+  --font-family-display: "Instrument Serif", Georgia, serif;
+  --font-family-sans: "Manrope", "Helvetica Neue", sans-serif;
+  --font-size-display: clamp(3.25rem, 1rem + 10vw, 9rem);
+  --font-size-heading: clamp(2.5rem, 1.5rem + 5.5vw, 6rem);
+  --font-size-subheading: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+  --font-size-hero: clamp(3.25rem, 8vw, 8rem);
+  --font-size-body: clamp(0.9375rem, 0.9rem + 0.2vw, 1.0625rem);
+  --font-size-label: clamp(0.6875rem, 0.67rem + 0.12vw, 0.8125rem);
+  --line-height-display: 0.9;
+  --line-height-heading: 0.98;
+  --line-height-body: 1.65;
+  --letter-spacing-tight: -0.035em;
+  --letter-spacing-label: 0.12em;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4rem;
+  --space-8: 6rem;
+  --space-9: 8rem;
+
+  --container-width: 90rem;
+  --reading-width: 44rem;
+  --page-gutter: clamp(1.25rem, 5vw, 5.5rem);
+  --grid-gap: clamp(1rem, 3vw, 3rem);
+  --section-space: clamp(4.5rem, 11vw, 10rem);
+  --hero-header-height: 4.5rem;
+  --portrait-position: center 35%;
+
+  --border-width: 1px;
+  --border-color: var(--color-border);
+  --border-radius-subtle: 0.125rem;
+
+  --transition-fast: 160ms;
+  --transition-base: 240ms;
+  --transition-easing: cubic-bezier(0.2, 0.65, 0.3, 1);
+}
