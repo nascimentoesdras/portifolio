@@ -54,7 +54,7 @@ As escalas usam `clamp()`; os gutters e o espaço entre elementos diminuem em te
 - **Sobre:** formação em Sistemas para Internet no IFRN e foco em soluções digitais para negócios.
 - **Serviços:** desenvolvimento de sites, landing pages, sistemas web e automações; cada item apresenta um benefício e uma chamada específica para conversar.
 - **Tecnologias e competências:** HTML5, CSS3, JavaScript, PHP, Python, Git, GitHub, Zabbix, Grafana, suporte técnico e infraestrutura de redes. Não são atribuídos níveis de domínio.
-- **Projetos:** lista mantida manualmente em `index.html`; a Pokédex aparece apenas por título e descrição, com link para a demonstração publicada em `https://nascimentoesdras.github.io/pokedex/`. As capturas WebP existentes em `assets/images/` não são exibidas nessa seção. Não há automação ligada aos pins do GitHub.
+- **Meu Lab:** lista mantida manualmente em `index.html`; a Pokédex aparece apenas por título e descrição, com link para a demonstração publicada em `https://nascimentoesdras.github.io/pokedex/`. Nenhum projeto usa imagens. Não há automação ligada aos pins do GitHub.
 - **Processo:** entendimento, planejamento, desenvolvimento e entrega.
 - **Contato:** WhatsApp, e-mail e perfil do GitHub; não há formulário sem backend.
 
@@ -62,7 +62,7 @@ Os dados editáveis estão em `assets/js/config.js`. O número do WhatsApp perma
 
 ## Movimento e desempenho
 
-Os identificadores numéricos das seções são renderizados imediatamente e permanecem estáticos para não atrasar a pintura inicial. ScrollTrigger anima os rótulos das seções e divisores conforme a rolagem; os elementos de conteúdo entram em grupos, em sequência. O módulo também oferece uma revelação para imagens marcadas com `data-scroll-image`, mas atualmente não há imagens com esse atributo na página. As animações de rolagem revertem ao voltar a navegar. Hero e animações de scroll respeitam `prefers-reduced-motion`, inclusive se a preferência mudar durante a visita.
+Os identificadores das seções usam nomes pretos em destaque e números secundários em cinza. ScrollTrigger anima cada seção com uma composição própria e mantém a sequência do processo da etapa 01 à 04. As animações de rolagem revertem ao voltar a navegar. Hero e animações de scroll respeitam `prefers-reduced-motion`, inclusive se a preferência mudar durante a visita.
 
 O retrato da Hero é prioritário e não usa carregamento tardio. Bootstrap é usado como CSS e grid responsivo; o bundle JavaScript não é carregado porque a página não usa componentes que dependam dele.
 
@@ -103,9 +103,9 @@ O retrato da Hero é prioritário e não usa carregamento tardio. Bootstrap é u
 - `assets/js/main.js`: ponto de entrada; espera o DOM estar pronto, configura os links de contato, atualiza o ano do rodapé e inicializa as animações.
 - `assets/js/animations/hero-animations.js`: animações de entrada da hero com GSAP e respeito a movimento reduzido.
 - `assets/js/animations/gsap-config.js`: registro do ScrollTrigger, configuração do GSAP e leitura da preferência de movimento reduzido.
-- `assets/js/animations/scroll-animations.js`: anima os rótulos das seções, divisores e grupos de conteúdo com ScrollTrigger; inclui suporte opcional a imagens marcadas com `data-scroll-image`, limpa os efeitos e observa a preferência de movimento reduzido.
+- `assets/js/animations/scroll-animations.js`: cria timelines direcionais próprias para cada seção, sincroniza a sequência 01 → 02 → 03 → 04 do processo com o scroll, limpa os efeitos e observa a preferência de movimento reduzido.
 - `assets/js/modules/README.md`: orientação para organização de futuros módulos JavaScript.
-- `assets/images/`: retrato da Hero e capturas WebP da Pokédex, que estão guardadas no projeto mas não aparecem na seção Projetos.
+- `assets/images/`: retrato da Hero e capturas WebP da Pokédex. Capturas não são exibidas na seção Meu Lab.
 - `assets/icons/` e `assets/fonts/`: arquivos estáticos adicionais, se necessários.
 - `.gitignore`: arquivos locais e saídas geradas que não devem ser versionados.
 
@@ -128,7 +128,7 @@ Abra `http://localhost:8000` no navegador. Não é necessário instalar dependê
 
 ## Adicionar animações GSAP
 
-As animações de entrada da Hero ficam em `assets/js/animations/hero-animations.js`; as animações editoriais ligadas ao scroll ficam em `assets/js/animations/scroll-animations.js`. Use GSAP registrado em `gsap-config.js`, agrupe elementos de conteúdo com `data-scroll-stagger` e `data-scroll-item` e use `data-scroll-rule` ou `data-scroll-image` para divisores e imagens. Os módulos usam `gsap.context()` para limpar os efeitos e observam mudanças na preferência de movimento reduzido. Evite `will-change` persistente e gatilhos individuais quando uma animação agrupada resolver o mesmo caso.
+As animações de entrada da Hero ficam em `assets/js/animations/hero-animations.js`; as animações editoriais ligadas ao scroll ficam em `assets/js/animations/scroll-animations.js`. Use GSAP registrado em `gsap-config.js`, agrupe elementos de conteúdo com `data-scroll-stagger` e `data-scroll-item` e use `data-scroll-rule` para divisores. Os módulos usam `gsap.context()` para limpar os efeitos e observam mudanças na preferência de movimento reduzido. Evite `will-change` persistente e gatilhos individuais quando uma animação agrupada resolver o mesmo caso.
 
 ## Adicionar estilos
 
@@ -141,6 +141,6 @@ Use `variables.css` para tokens compartilhados, `main.css` para regras globais e
 - Preserve a direção editorial monocromática, a combinação serifada/sans-serif, o espaço em branco, a assimetria e as divisórias discretas. Evite transformar a página em um template genérico.
 - Não invente informações pessoais, clientes, métricas ou resultados comerciais. O telefone do WhatsApp continua sem configuração; seus dados e mensagens devem permanecer centralizados em `assets/js/config.js`.
 - A lista de projetos é manual. Para adicionar um projeto, atualize `index.html` com título, descrição factual e URL da implementação publicada; não use o repositório como destino do botão “Abrir”. A automação dos pins do GitHub não está configurada.
-- A seção Projetos não deve exibir imagens enquanto isso não for solicitado. As capturas existentes em `assets/images/` são arquivos guardados, não conteúdo ativo da seção.
+- A seção Meu Lab não deve exibir imagens dos projetos. As capturas existentes em `assets/images/` são arquivos guardados, não conteúdo ativo da seção.
 - Mantenha os índices numéricos das seções sem animação GSAP; animações existentes devem respeitar `prefers-reduced-motion` e usar os módulos já organizados em `assets/js/animations/`.
 - Ao alterar layout ou tipografia, confira pelo menos mobile, tablet e desktop e verifique ausência de overflow horizontal.
