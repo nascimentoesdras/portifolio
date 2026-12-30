@@ -4,6 +4,7 @@ html {
 
 body {
   min-height: 100%;
+  overflow-x: hidden;
   background-color: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-family-sans);
@@ -59,6 +60,7 @@ body {
 }
 
 .hero {
+  overflow-x: hidden;
   min-height: calc(100svh - var(--hero-header-height));
 }
 

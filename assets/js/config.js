@@ -4,7 +4,7 @@ export const appConfig = Object.freeze({
   contact: Object.freeze({
     whatsapp: Object.freeze({
       baseUrl: 'https://wa.me/',
-      phoneNumber: '',
+      phoneNumber: '5584997014629',
       messages: Object.freeze({
         general: 'Olá! Gostaria de conversar sobre uma solução digital.',
         site: 'Olá! Tenho interesse em desenvolver um site.',
